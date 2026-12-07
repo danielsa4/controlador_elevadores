@@ -1,0 +1,15 @@
+Ferramenta: GHDL (--std=08) com visualizacao no GTKWave.
+
+Executar todos os testbenches, a partir da raiz do projeto:
+    sh sim/run_all.sh
+
+Executar um testbench isolado:
+    cd sim
+    ghdl -a --std=08 --workdir=work ../src/*.vhd ../tb/*.vhd
+    ghdl -e --std=08 --workdir=work tb_elevator_controller
+    ghdl -r --std=08 --workdir=work tb_elevator_controller --wave=waves/tb_elevator_controller.ghw
+
+Visualizar as formas de onda:
+    gtkwave sim/waves/tb_elevator_controller.ghw
+
+Os logs ficam em sim/logs.

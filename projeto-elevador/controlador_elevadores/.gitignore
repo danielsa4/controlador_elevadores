@@ -1,0 +1,4 @@
+sim/work/
+sim/waves/
+*.o
+*.cf

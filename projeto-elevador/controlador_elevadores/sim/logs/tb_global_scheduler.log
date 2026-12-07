@@ -1,0 +1,26 @@
+../../src/ieee2008/numeric_std-body.vhdl:1624:7:@0ms:(assertion warning): NUMERIC_STD.">=": metavalue detected, returning FALSE
+../../src/ieee2008/numeric_std-body.vhdl:1873:7:@0ms:(assertion warning): NUMERIC_STD."=": metavalue detected, returning FALSE
+../../src/ieee2008/numeric_std-body.vhdl:1624:7:@0ms:(assertion warning): NUMERIC_STD.">=": metavalue detected, returning FALSE
+../../src/ieee2008/numeric_std-body.vhdl:1873:7:@0ms:(assertion warning): NUMERIC_STD."=": metavalue detected, returning FALSE
+../../src/ieee2008/numeric_std-body.vhdl:1624:7:@0ms:(assertion warning): NUMERIC_STD.">=": metavalue detected, returning FALSE
+../../src/ieee2008/numeric_std-body.vhdl:1873:7:@0ms:(assertion warning): NUMERIC_STD."=": metavalue detected, returning FALSE
+../../src/ieee2008/numeric_std-body.vhdl:1472:7:@0ms:(assertion warning): NUMERIC_STD."<=": metavalue detected, returning FALSE
+../tb/tb_global_scheduler.vhd:155:9:@0ms:(report note): === INICIO: tb_global_scheduler ===
+../../src/ieee2008/numeric_std-body.vhdl:1320:7:@0ms:(assertion warning): NUMERIC_STD."<": metavalue detected, returning FALSE
+../../src/ieee2008/numeric_std-body.vhdl:1320:7:@0ms:(assertion warning): NUMERIC_STD."<": metavalue detected, returning FALSE
+../../src/ieee2008/numeric_std-body.vhdl:1873:7:@0ms:(assertion warning): NUMERIC_STD."=": metavalue detected, returning FALSE
+../../src/ieee2008/numeric_std-body.vhdl:1873:7:@0ms:(assertion warning): NUMERIC_STD."=": metavalue detected, returning FALSE
+../../src/ieee2008/numeric_std-body.vhdl:1873:7:@0ms:(assertion warning): NUMERIC_STD."=": metavalue detected, returning FALSE
+../tb/tb_global_scheduler.vhd:160:9:@46ns:(report note): --- Reset: nenhuma chamada pendente ou atribuida
+../tb/tb_global_scheduler.vhd:164:9:@46ns:(report note): --- Cenario 5: chamada no andar do elevador parado
+../tb/tb_global_scheduler.vhd:181:9:@286ns:(report note): --- Cenario 6: escolha por proximidade
+../tb/tb_global_scheduler.vhd:195:9:@426ns:(report note): --- Cenario 7: escolha por direcao
+../tb/tb_global_scheduler.vhd:208:9:@566ns:(report note): --- Cenario 7b: a direcao decide mesmo com elevador mais distante
+../tb/tb_global_scheduler.vhd:220:9:@706ns:(report note): --- Cenario 7c: direcao incompativel nao e priorizada
+../tb/tb_global_scheduler.vhd:232:9:@846ns:(report note): --- Cenario 7d: elevador que ja passou do andar nao e priorizado
+../tb/tb_global_scheduler.vhd:244:9:@986ns:(report note): --- Cenario 9: empate
+../tb/tb_global_scheduler.vhd:262:9:@1226ns:(report note): --- Regra 7: elevador fora de servico
+../tb/tb_global_scheduler.vhd:274:9:@1366ns:(report note): --- Chamadas invalidas ignoradas
+../tb/tb_global_scheduler.vhd:286:9:@1506ns:(report note): --- Cenario 8: chamadas concorrentes
+../tb/tb_global_scheduler.vhd:321:9:@1796ns:(report note): --- Botao mantido pressionado
+../tb/tb_global_scheduler.vhd:341:13:@2406ns:(report note): === SIMULACAO CONCLUIDA COM SUCESSO ===

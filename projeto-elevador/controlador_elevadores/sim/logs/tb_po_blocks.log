@@ -1,0 +1,7 @@
+../tb/tb_po_blocks.vhd:101:9:@0ms:(report note): === INICIO: tb_po_blocks ===
+../tb/tb_po_blocks.vhd:106:9:@26ns:(report note): --- floor_validator
+../tb/tb_po_blocks.vhd:117:9:@90ns:(report note): --- floor_counter
+../tb/tb_po_blocks.vhd:139:9:@606ns:(report note): --- request_reg
+../tb/tb_po_blocks.vhd:177:9:@686ns:(report note): --- door_timer
+../tb/tb_po_blocks.vhd:194:9:@756ns:(report note): --- request_compare
+../tb/tb_po_blocks.vhd:237:13:@776ns:(report note): === SIMULACAO CONCLUIDA COM SUCESSO ===
