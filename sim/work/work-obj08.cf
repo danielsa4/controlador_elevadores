@@ -1,0 +1,70 @@
+v 4
+file "/home/danie/Projetos/atividades/circuitos/projeto-elevador/controlador_elevadores/sim/" "../tb/tb_po_blocks.vhd" "fa27041d3310c583c8abb8eb56a626953ad86608" "20261207143211.395":
+  entity tb_po_blocks at 1( 0) + 0 on 55;
+  architecture sim of tb_po_blocks at 9( 133) + 0 on 56;
+file "/home/danie/Projetos/atividades/circuitos/projeto-elevador/controlador_elevadores/sim/" "../tb/tb_global_scheduler.vhd" "3a269b754b618d6a1b5d75c3c49e2be39880ea55" "20261207143211.392":
+  entity tb_global_scheduler at 1( 0) + 0 on 53;
+  architecture sim of tb_global_scheduler at 9( 140) + 0 on 54;
+file "/home/danie/Projetos/atividades/circuitos/projeto-elevador/controlador_elevadores/sim/" "../tb/tb_elevator_controller.vhd" "db889cb887435885ff22ed21ce422cb9558becb7" "20261207143211.390":
+  entity tb_elevator_controller at 1( 0) + 0 on 51;
+  architecture sim of tb_elevator_controller at 9( 143) + 0 on 52;
+file "/home/danie/Projetos/atividades/circuitos/projeto-elevador/controlador_elevadores/sim/" "../tb/tb_building_controller.vhd" "57d0e7d238284d2302a68aab12348cfed3b5e567" "20261207143211.388":
+  entity tb_building_controller at 1( 0) + 0 on 49;
+  architecture sim of tb_building_controller at 9( 143) + 0 on 50;
+file "/home/danie/Projetos/atividades/circuitos/projeto-elevador/controlador_elevadores/sim/" "../src/building_controller.vhd" "deb3cfd0c895eb9f76433fdf7ac15946ec17dc33" "20261207143211.385":
+  entity building_controller at 1( 0) + 0 on 47;
+  architecture structural of building_controller at 33( 1258) + 0 on 48;
+file "/home/danie/Projetos/atividades/circuitos/projeto-elevador/controlador_elevadores/sim/" "../src/global_scheduler.vhd" "80bcbaa8fbc89bf65d274c05443176916576055e" "20261207143211.384":
+  entity global_scheduler at 1( 0) + 0 on 45;
+  architecture structural of global_scheduler at 28( 951) + 0 on 46;
+file "/home/danie/Projetos/atividades/circuitos/projeto-elevador/controlador_elevadores/sim/" "../src/scheduler_control.vhd" "2a1183e6b9c5381ec4aba39302224d58377bf439" "20261207143211.383":
+  entity scheduler_control at 1( 0) + 0 on 43;
+  architecture rtl of scheduler_control at 17( 403) + 0 on 44;
+file "/home/danie/Projetos/atividades/circuitos/projeto-elevador/controlador_elevadores/sim/" "../src/assign_latch.vhd" "68f936d566f5a1e9abec8a300112e35e8065c949" "20261207143211.383":
+  entity assign_latch at 1( 0) + 0 on 41;
+  architecture rtl of assign_latch at 23( 652) + 0 on 42;
+file "/home/danie/Projetos/atividades/circuitos/projeto-elevador/controlador_elevadores/sim/" "../src/min_selector.vhd" "1422d37bdfbccd7a6f10c0526143c10966218e38" "20261207143211.382":
+  entity min_selector at 1( 0) + 0 on 39;
+  architecture rtl of min_selector at 15( 318) + 0 on 40;
+file "/home/danie/Projetos/atividades/circuitos/projeto-elevador/controlador_elevadores/sim/" "../src/cost_unit.vhd" "554c9dc1d22b1fb474c43a3e5735b2617c715a23" "20261207143211.382":
+  entity cost_unit at 1( 0) + 0 on 37;
+  architecture rtl of cost_unit at 19( 519) + 0 on 38;
+file "/home/danie/Projetos/atividades/circuitos/projeto-elevador/controlador_elevadores/sim/" "../src/call_selector.vhd" "ab291470c392b95dd4fde75de1088855efd5cc51" "20261207143211.381":
+  entity call_selector at 1( 0) + 0 on 35;
+  architecture rtl of call_selector at 18( 461) + 0 on 36;
+file "/home/danie/Projetos/atividades/circuitos/projeto-elevador/controlador_elevadores/sim/" "../src/call_store.vhd" "62c37c85b3c3e623c7e12af05ba79c434857d787" "20261207143211.380":
+  entity call_store at 1( 0) + 0 on 33;
+  architecture rtl of call_store at 24( 785) + 0 on 34;
+file "/home/danie/Projetos/atividades/circuitos/projeto-elevador/controlador_elevadores/sim/" "../src/hall_edge_detect.vhd" "1f4024be837c070e8374c66b17aad6fad5efb298" "20261207143211.379":
+  entity hall_edge_detect at 1( 0) + 0 on 31;
+  architecture rtl of hall_edge_detect at 16( 396) + 0 on 32;
+file "/home/danie/Projetos/atividades/circuitos/projeto-elevador/controlador_elevadores/sim/" "../src/elevator_controller.vhd" "83271962df094d06dcc0fb52ec885ecb2e8a247e" "20261207143211.378":
+  entity elevator_controller at 1( 0) + 0 on 29;
+  architecture structural of elevator_controller at 29( 1051) + 0 on 30;
+file "/home/danie/Projetos/atividades/circuitos/projeto-elevador/controlador_elevadores/sim/" "../src/elevator_control_unit.vhd" "b9ede4b46f970e0ae3cf33088b55b939bb1c1d15" "20261207143211.377":
+  entity elevator_control_unit at 1( 0) + 0 on 27;
+  architecture rtl of elevator_control_unit at 32( 1288) + 0 on 28;
+file "/home/danie/Projetos/atividades/circuitos/projeto-elevador/controlador_elevadores/sim/" "../src/elevator_datapath.vhd" "35e53c64a82e4e6389f94259e91f61a01c52ae3a" "20261207143211.375":
+  entity elevator_datapath at 1( 0) + 0 on 25;
+  architecture structural of elevator_datapath at 40( 1685) + 0 on 26;
+file "/home/danie/Projetos/atividades/circuitos/projeto-elevador/controlador_elevadores/sim/" "../src/request_compare.vhd" "b1fd6a5ead37769ab45e60b8798fd4a5211413c7" "20261207143211.374":
+  entity request_compare at 1( 0) + 0 on 23;
+  architecture rtl of request_compare at 21( 619) + 0 on 24;
+file "/home/danie/Projetos/atividades/circuitos/projeto-elevador/controlador_elevadores/sim/" "../src/door_timer.vhd" "272e2be78f50fb7517f183be43ec6bcaa5158cc8" "20261207143211.374":
+  entity door_timer at 1( 0) + 0 on 21;
+  architecture rtl of door_timer at 19( 390) + 0 on 22;
+file "/home/danie/Projetos/atividades/circuitos/projeto-elevador/controlador_elevadores/sim/" "../src/direction_reg.vhd" "8d6d4130fd399dc0444183616f91ce1653ea9fd7" "20261207143211.372":
+  entity direction_reg at 1( 0) + 0 on 19;
+  architecture rtl of direction_reg at 15( 329) + 0 on 20;
+file "/home/danie/Projetos/atividades/circuitos/projeto-elevador/controlador_elevadores/sim/" "../src/request_reg.vhd" "63ecfafb58ea3a3f4426b951674c0bcd2ab2ded7" "20261207143211.371":
+  entity request_reg at 1( 0) + 0 on 17;
+  architecture rtl of request_reg at 18( 407) + 0 on 18;
+file "/home/danie/Projetos/atividades/circuitos/projeto-elevador/controlador_elevadores/sim/" "../src/floor_counter.vhd" "2e1826b461e9341b35741bd93db4a56378f6bd7d" "20261207143211.370":
+  entity floor_counter at 1( 0) + 0 on 15;
+  architecture rtl of floor_counter at 16( 329) + 0 on 16;
+file "/home/danie/Projetos/atividades/circuitos/projeto-elevador/controlador_elevadores/sim/" "../src/floor_validator.vhd" "2fe2889d97039784e7fafa5b2e5c668f098cafaa" "20261207143211.370":
+  entity floor_validator at 1( 0) + 0 on 13;
+  architecture rtl of floor_validator at 13( 218) + 0 on 14;
+file "/home/danie/Projetos/atividades/circuitos/projeto-elevador/controlador_elevadores/sim/" "../src/elevator_pkg.vhd" "f7d65419fea30bd655b36d3a28c9790770fc6c46" "20261207143211.368":
+  package elevator_pkg at 1( 0) + 0 on 11 body;
+  package body elevator_pkg at 50( 2001) + 0 on 12;
